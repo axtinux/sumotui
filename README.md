@@ -1,6 +1,8 @@
 # sumotui
 Sumo TUI is a text console application to display Sumo tournament (basho) player stats
 
+![Sumo TUI Screenshot](screenshot01.png)
+
 # Quickstart
 ```
 $ pip3 install -r requirements.txt
